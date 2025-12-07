@@ -1,0 +1,16 @@
+# Dependencias pesadas
+node_modules
+/bezkoder-api/node_modules
+/bezkoder-ui/node_modules
+
+# Archivos de entorno (SECRETOS)
+.env
+
+# Carpetas de compilación
+build
+dist
+.git
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
